@@ -1,0 +1,13 @@
+references/
+review-drafts/
+node_modules/
+.next/
+out/
+screenshots/
+*.tsbuildinfo
+.env*
+!.env.example
+
+
+HANDOFF.md
+AGENTS.md
